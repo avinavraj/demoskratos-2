@@ -1,0 +1,49 @@
+/* ==========================================================================
+   VĀYA Design Tokens — Strictly Two Calm Luxury Themes (Day & Night)
+   Commercial-free fonts (SIL OFL) bundled locally via @fontsource.
+   ========================================================================== */
+
+:root,
+[data-theme='day'] {
+  --bg: #f4f1ea;
+  --surface: #faf8f4;
+  --surface-alt: #eae4d9;
+  --ink: #161513;
+  --ink-muted: #524c44;
+  --ink-soft: #6f675c;
+  --line: rgba(22, 21, 19, 0.11);
+  --line-strong: rgba(22, 21, 19, 0.24);
+  --accent: #44503b;
+  --accent-ink: #faf8f4;
+  --brass: #8f7449;
+  --nav-bg: rgba(244, 241, 234, 0.92);
+  --card-dark: #141311;
+  --card-dark-ink: #f2eee6;
+  --card-dark-muted: #aca497;
+  --card-dark-line: rgba(242, 238, 230, 0.14);
+  --card-dark-accent: #c9a66e;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+  color-scheme: light;
+}
+
+[data-theme='night'] {
+  --bg: #0e0e0d;
+  --surface: #171614;
+  --surface-alt: #21201c;
+  --ink: #f2eee6;
+  --ink-muted: #b2aaa0;
+  --ink-soft: #8a8276;
+  --line: rgba(242, 238, 230, 0.11);
+  --line-strong: rgba(242, 238, 230, 0.26);
+  --accent: #c9a66e;
+  --accent-ink: #12110f;
+  --brass: #c9a66e;
+  --nav-bg: rgba(14, 14, 13, 0.92);
+  --card-dark: #0a0a09;
+  --card-dark-ink: #f5f1e9;
+  --card-dark-muted: #a9a195;
+  --card-dark-line: rgba(245, 241, 233, 0.14);
+  --card-dark-accent: #d2b078;
+  color-scheme: dark;
+}
