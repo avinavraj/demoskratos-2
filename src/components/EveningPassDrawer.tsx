@@ -177,7 +177,7 @@ export function EveningPassDrawer({
                     className="font-mono-ui text-xs uppercase tracking-[0.14em]"
                     style={{ color: '#C9A66E' }}
                   >
-                    Held · Ref #{result.referenceCode}
+                    Concept Hold · Ref #{result.referenceCode}
                   </p>
                   <p className="text-sm leading-relaxed">{result.message}</p>
                   <button

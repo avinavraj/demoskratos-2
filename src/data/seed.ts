@@ -18,7 +18,27 @@ export const HOUSE_METRICS: HouseMetric[] = [
   { value: '02:00', label: 'Last Pour' },
 ];
 
-export const EVENING_DATES = ['Fri, 25 Dec', 'Sat, 26 Dec', 'Sun, 27 Dec'] as const;
+const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] as const;
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] as const;
+
+/**
+ * Always returns the upcoming Friday through Sunday based on the visitor's local date.
+ */
+function getUpcomingWeekendDates(): readonly [string, string, string] {
+  const now = new Date();
+  const base = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const daysUntilFriday = (5 - base.getDay() + 7) % 7;
+
+  const formatDay = (offset: number) => {
+    const d = new Date(base);
+    d.setDate(base.getDate() + daysUntilFriday + offset);
+    return `${WEEKDAYS[d.getDay()]}, ${d.getDate()} ${MONTHS[d.getMonth()]}`;
+  };
+
+  return [formatDay(0), formatDay(1), formatDay(2)];
+}
+
+export const EVENING_DATES = getUpcomingWeekendDates();
 
 export const SPATIAL_SPOTS: SpatialSpot[] = [
   {
@@ -57,7 +77,7 @@ export const SPATIAL_SPOTS: SpatialSpot[] = [
     id: 'hearth',
     code: '03',
     label: 'Zone 03 / 04',
-    tag: '2 seats left',
+    tag: '14 seats',
     level: 'LEVEL 00 · HEARTH',
     name: 'The Fire Counter',
     description:
@@ -186,7 +206,7 @@ export const VINYL_SIDES: Record<'A' | 'B', VinylSide> = {
     title: 'Ambient & Deep Soul',
     curator: 'Session curated by the Sunken Bar',
     tracks: [
-      { id: 'a1', title: 'Still Water on Limestone', artist: 'Solen Tape Ensemble', duration: '04:18' },
+      { id: 'a1', title: 'Still Water on Limestone', artist: 'Low Tide Ensemble', duration: '04:18' },
       { id: 'a2', title: 'Cedar Loop No. 04', artist: 'Veran Trio', duration: '05:42' },
       { id: 'a3', title: 'Late Breeze, Courtyard', artist: 'N. Kaldor', duration: '06:10' },
     ],

@@ -23,8 +23,8 @@ export function ClosingSection({ onOpenReserve }: ClosingSectionProps) {
             Stay for the weekend. Or just come for a late pour.
           </h2>
           <p className="text-sm leading-relaxed sm:text-base" style={{ color: 'var(--ink-muted)' }}>
-            Valet &amp; discreet side entry 24/7. Private buyouts available for up to 60 seated
-            guests.
+            Valet &amp; discreet side entry daily from 18:00. Private buyouts available for up to
+            60 seated guests.
           </p>
         </div>
 

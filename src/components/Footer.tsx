@@ -9,7 +9,7 @@ export function Footer({ onOpenReserve }: FooterProps) {
     <footer className="space-y-12 border-t pt-12 pb-6" style={{ borderColor: 'var(--line)' }}>
       <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12">
         {/* Brand Column */}
-        <div className="space-y-3 lg:col-span-4">
+        <div className="space-y-3 lg:col-span-3">
           <span
             className="font-display block text-2xl font-medium tracking-[0.12em]"
             style={{ color: 'var(--ink)' }}
@@ -60,7 +60,7 @@ export function Footer({ onOpenReserve }: FooterProps) {
         </div>
 
         {/* Concierge Column */}
-        <div className="space-y-3 lg:col-span-2">
+        <div className="space-y-3 lg:col-span-3">
           <p
             className="font-mono-ui text-xs uppercase tracking-[0.12em]"
             style={{ color: 'var(--ink-soft)' }}
@@ -68,7 +68,9 @@ export function Footer({ onOpenReserve }: FooterProps) {
             Concierge
           </p>
           <div className="space-y-1.5 text-sm" style={{ color: 'var(--ink-muted)' }}>
-            <p className="truncate">{brandConfig.contact.email}</p>
+            <p className="break-words">
+              {brandConfig.contact.email}
+            </p>
             <p className="font-mono-ui text-xs">{brandConfig.contact.phone}</p>
             <button
               type="button"
@@ -88,7 +90,15 @@ export function Footer({ onOpenReserve }: FooterProps) {
         style={{ borderColor: 'var(--line)', color: 'var(--ink-soft)' }}
       >
         <p>
-          © {brandConfig.copyrightYear} {brandConfig.legalName}. All rights reserved.
+          Concept by{' '}
+          <a
+            href="https://reachorion.net"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4 transition-colors hover:text-[var(--ink)]"
+          >
+            Reach Orion
+          </a>
         </p>
         <div className="flex flex-wrap gap-6">
           <a href="#walkthrough" className="transition-colors hover:text-[var(--ink)]">

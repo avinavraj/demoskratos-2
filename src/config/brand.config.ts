@@ -14,7 +14,7 @@ export const brandConfig = {
   copyrightYear: 2026,
   apiBaseUrl: import.meta.env.VITE_API_BASE_URL ?? '',
   address: {
-    line1: '14 Solen Lane, Veran Harbour',
+    line1: '14 Olive Lane, Veran Harbour',
     line2: 'North Coast · Private Side Entry',
     note: 'Daily · Check-in 15:00 · Checkout 12:00',
   },

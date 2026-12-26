@@ -27,6 +27,6 @@ export async function submitEveningHold(
     referenceCode: `VH-${suffix}`,
     status: 'held',
     message:
-      'Your evening pass has been received by our concierge desk. No card has been charged — we will follow up shortly to confirm arrival details.',
+      'This is a concept site — no reservation was sent and no card was charged.',
   };
 }
